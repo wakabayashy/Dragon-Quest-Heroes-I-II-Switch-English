@@ -44,7 +44,7 @@ Testing is being carried out by invited testers. Reports are especially useful f
 
 Please include a screenshot or video, the game and location, the action that triggered the issue, and the hardware or emulator used.
 
-**Beta access is private and available on request.** Contact wakabayashy through the team Discord. Access can be authorized individually.
+**Beta access is private and available on request.** Contact wakabayashy through my Discord server. Access can be authorized individually.
 
 ## Community
 
@@ -56,7 +56,7 @@ No public patch download is announced in this repository at this time.
 
 ## Credits
 
-**Team / project release:** wakabayashy
+**Project / release:** wakabayashy
 
 This project uses the official English PS4 localization as a source for shared content. Additional translation and technical integration are part of the Switch project.
 
